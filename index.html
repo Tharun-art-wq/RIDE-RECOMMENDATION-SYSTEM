@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ThrillPath: Animated Ride Recommendation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🎢 ThrillPath</h2>
+    <p class="subtitle">Discover your perfect ride with animated pathways!</p>
+
+    <!-- Input Section -->
+    <input type="number" id="age" placeholder="Enter your age">
+    <select id="thrill">
+        <option value="">Select thrill level</option>
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+    </select>
+    <select id="type">
+        <option value="">Preferred ride type</option>
+        <option value="water">Water Rides</option>
+        <option value="roller">Roller Coasters</option>
+        <option value="kids">Kids Ride</option>
+    </select>
+
+    <button onclick="recommendRide()">Get Recommendation</button>
+
+    <!-- Output / Animated Path Section -->
+    <div id="output-container" class="output-container"></div>
+
+    <!-- Optional pathway visualization -->
+    <svg id="pathways" class="pathways"></svg>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
